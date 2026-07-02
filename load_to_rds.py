@@ -6,7 +6,7 @@ df = pd.read_csv("../data/cleaned_sales.csv")
 
 # RDS connection
 engine = create_engine(
-    "mysql+pymysql://admin:Yashashwani123@ecommerce-db.cbe240o8sruy.ap-south-1.rds.amazonaws.com/ecommerce_db"
+    "mysql+pymysql://admin:YOUR_PASSWORD@ecommerce-db.cbe240o8sruy.ap-south-1.rds.amazonaws.com/ecommerce_db"
 )
 
 # Upload data
